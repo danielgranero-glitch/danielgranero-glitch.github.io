@@ -1,0 +1,12 @@
+/mi-sitio-web
+ ├── index.html
+ ├── /web
+ │    └── pagina2.html
+ └── /img
+      └── logo.png
+     <a href="web/pagina2.html">Ir a página 2</a>
+<a href="https://www.google.com">Google</a>
+
+<img src="img/logo.png" alt="Logo">
+<img src="../img/logo.png" alt="Logo">
+<img src="https://via.placeholder.com/photo/random/200x200" alt="Imagen aleatoria">
